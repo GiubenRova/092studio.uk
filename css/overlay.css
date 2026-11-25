@@ -1,0 +1,13 @@
+.project-panel{position:fixed;inset:0 0 0 var(--sidebar);z-index:20;background:var(--paper);overflow-y:auto;overscroll-behavior:contain;transform:translateX(100%);transition:transform 250ms ease;outline:none}
+.project-panel.open{transform:translateX(0)}
+html.panel-active{overflow:hidden}
+.panel-bar{position:sticky;top:0;z-index:2;background:var(--paper);border-bottom:var(--line);display:flex;align-items:center;justify-content:space-between;padding:10px var(--gutter);gap:8px}
+.panel-actions{display:flex;align-items:center;gap:6px}
+.panel-bar button{font:inherit;font-size:13px;cursor:pointer;color:var(--ink);background:transparent;border:0;padding:12px;transition:background-color 150ms,color 150ms}
+.panel-bar button:hover,.panel-bar button:focus-visible{background:var(--blue);color:white;outline:2px solid var(--blue);outline-offset:2px}
+.panel-bar button[aria-label="Close case study"]{font-size:24px;line-height:1;padding:6px 12px}
+.panel-content{padding:0 var(--gutter) var(--gutter);min-height:60vh}
+.panel-content .case-heading{margin-top:36px}
+.visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+@media(max-width:620px){.project-panel{left:0}.panel-bar{padding:8px 12px}.panel-content{padding:0 20px 30px}.panel-bar button{padding:10px 8px}}
+@media(prefers-reduced-motion:reduce){.project-panel{transition:none}}
