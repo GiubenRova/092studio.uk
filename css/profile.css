@@ -1,0 +1,93 @@
+/* About and Contact views — loaded after the existing stylesheets. */
+
+/* About cover: 2:1 artwork, full width, with the original logo as fallback. */
+.about-cover {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  background: var(--blue);
+}
+
+.about-cover .about-logo {
+  width: 100%;
+  max-width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* Portrait: 4:5, rather than the default landscape asset ratio. */
+.about-portrait {
+  width: min(100%, 480px);
+}
+
+.about-portrait .asset-placeholder,
+.about-portrait img {
+  aspect-ratio: 4 / 5;
+}
+
+/* Contact view */
+.contact-content {
+  max-width: 1000px;
+}
+
+.contact-content h2 {
+  font-size: clamp(38px, 6vw, 88px);
+  overflow-wrap: break-word;
+}
+
+.contact-intro {
+  max-width: 55ch;
+  font-size: clamp(16px, 2vw, 22px);
+  line-height: 1.5;
+  margin-bottom: 48px;
+}
+
+.contact-group {
+  border-top: var(--line);
+  padding-top: 16px;
+  margin-top: 28px;
+}
+
+.contact-group h3 {
+  margin: 0 0 16px;
+}
+
+.contact-link {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 8px;
+  font-size: clamp(18px, 2.8vw, 34px);
+  letter-spacing: -.035em;
+  border-bottom: var(--line);
+}
+
+.contact-link span:first-child {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.contact-email {
+  color: var(--blue);
+  font-weight: 600;
+}
+
+.contact-link:hover,
+.contact-link:focus-visible {
+  color: #fff;
+  background: var(--blue);
+}
+
+.contact-location {
+  margin-top: 48px;
+  font-size: 11px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 620px) {
+  .contact-intro {
+    margin-bottom: 32px;
+  }
+}

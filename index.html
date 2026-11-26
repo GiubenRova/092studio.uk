@@ -1,52 +1,255 @@
 <!doctype html>
 <html lang="en-GB">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>092 Studio — Selected Work</title>
-<link rel="icon" type="image/png" href="images/favicon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/case-study.css">
-<link rel="stylesheet" href="css/overlay.css">
-<script src="js/main.js" defer></script>
-<script src="js/overlay.js" defer></script>
-</head>
-<body>
-<a class="skip" href="#main">Skip to content</a>
-<aside class="sidebar">
-<div>
-<a class="brand" href="#work" aria-label="092 Studio homepage">092 Studio<span aria-hidden="true">↖</span></a>
-<nav aria-label="Main navigation">
-<a href="#work" data-nav="work">Work <span aria-hidden="true">↗</span></a>
-<a href="#about" data-nav="about">About <span aria-hidden="true">↗</span></a>
-<a href="#contact" data-nav="contact">Contact <span aria-hidden="true">↗</span></a>
-</nav>
-<div class="intro"><p>Independent creative studio.</p><p>Graphic design, visual identities and creative communication.</p><p>London, United Kingdom.</p></div>
-</div>
-<footer>092 STUDIO — LONDON, UK<br>© 2026 092 STUDIO</footer>
-</aside>
-<main id="main" tabindex="-1">
-<section id="work" class="view">
-<header class="section-header"><h1>Selected work</h1><span>01 — 05</span></header>
-<div class="projects">
-<a class="project wide" href="work/carpi-calcio.html"><div class="cover cover-one"><span>CARPI<br>CALCIO<small>IMAGE PLACEHOLDER</small></span></div><div class="project-meta"><strong>Carpi Calcio</strong><span>Visual identity / Video &nbsp; ↗</span></div></a>
-<a class="project" href="work/fortitudo-pallacanestro-bologna-103.html"><div class="cover cover-two">FORTITUDO</div><div class="project-meta"><strong>Fortitudo Bologna</strong><span>Digital art direction &nbsp; ↗</span></div></a>
-<a class="project" href="work/ricostruzione-emilia-romagna-2012-2022.html"><div class="cover cover-three">RICOSTRUZIONE.</div><div class="project-meta"><strong>Ricostruzione.</strong><span>Documentary / Post-production &nbsp; ↗</span></div></a>
-<a class="project wide" href="work/comitato-ventotene.html"><div class="cover cover-four">COMITATO VENTOTENE</div><div class="project-meta"><strong>Comitato Ventotene</strong><span>Visual identity / Brand applications &nbsp; ↗</span></div></a>
-<a class="project wide" href="#project-05"><div class="cover cover-five">05.</div><div class="project-meta"><strong>Project 05</strong><span>↗</span></div></a>
-</div>
-<div class="endnote">END OF SELECTED WORK <span>092</span></div>
-</section>
-<section id="about" class="view" hidden><header class="section-header"><h1>About</h1></header><img class="about-logo" src="images/logo.svg" alt="092 Studio logo"><h2>092 Studio.</h2><p>Independent graphic design, visual identities and creative communication.</p><p class="placeholder-note">Studio profile — content to be added.</p></section>
-<section id="contact" class="view" hidden><header class="section-header"><h1>Contact</h1></header><h2>Let’s work together.</h2><p class="placeholder-note">Contact details — to be added.</p></section>
-<section id="case-study" class="view" hidden><a class="back" href="#work">← Selected work</a><header class="section-header"><h1>Case study</h1></header><h2 id="case-title"></h2><div class="cover case-cover">PROJECT IMAGE</div><p class="placeholder-note">Case study content — to be added.</p></section>
-</main>
-<section id="project-panel" class="project-panel" aria-label="Project case study" hidden inert>
-<header class="panel-bar"><button type="button" data-close-panel>← All projects</button><div class="panel-actions"><button type="button" id="copy-project" aria-label="Copy project link">Share link ↗</button><button type="button" data-close-panel aria-label="Close case study">×</button></div></header>
-<div id="panel-content" class="panel-content"></div><p id="panel-status" class="visually-hidden" role="status"></p>
-</section>
-</body>
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>092 Studio — Selected Work</title>
+    <link rel="icon" type="image/png" href="images/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/case-study.css">
+    <link rel="stylesheet" href="css/overlay.css">
+    <link rel="stylesheet" href="css/profile.css">
+    <script src="js/main.js" defer></script>
+    <script src="js/overlay.js" defer></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+    <!-- Sidebar and navigation -->
+    <aside class="sidebar">
+      <div>
+        <a class="brand" href="#work" aria-label="092 Studio homepage">092 Studio<span aria-hidden="true">↖</span></a>
+        <nav aria-label="Main navigation">
+          <a href="#work" data-nav="work">Work <span aria-hidden="true">↗</span></a>
+          <a href="#about" data-nav="about">About <span aria-hidden="true">↗</span></a>
+          <a href="#contact" data-nav="contact">Contact <span aria-hidden="true">↗</span></a>
+        </nav>
+        <div class="intro">
+          <p>Independent creative studio.</p>
+          <p>Graphic design, visual identities and creative communication.</p>
+          <p>London, United Kingdom.</p>
+        </div>
+      </div>
+      <footer>092 STUDIO — LONDON, UK<br/>© 2026 092 STUDIO</footer>
+    </aside>
+    <!-- Main content -->
+    <main id="main" tabindex="-1">
+      <section id="work" class="view">
+        <header class="section-header">
+          <h1>Selected work</h1>
+          <span>01 — 06</span>
+        </header>
+        <div class="projects">
+          <a class="project wide" href="work/carpi-calcio.html">
+            <div class="cover cover-one">
+        <img
+         src="/images/home/carpi-c.jpg"
+          alt="Carpi Calcio visual identity"
+         >
+           </div>
+            <div class="project-meta">
+           <strong>Carpi Calcio</strong>
+            <span>Visual identity / Video ↗</span>
+           </div>
+         </a>
+          </a>
+          <a class="project" href="work/fortitudo-pallacanestro-bologna-103.html">
+            <div class="cover cover-two">
+        <img
+         src="/images/home/fortitudo-c.jpg"
+          alt="Fortitudo Pallacanestro Bologna 103 visual identity"
+         >
+            </div>
+            <div class="project-meta">
+              <strong>Fortitudo Bologna</strong>
+              <span>Digital art direction  ↗</span>
+            </div>
+          </a>
+          <a class="project" href="work/ricostruzione-emilia-romagna-2012-2022.html">
+            <div class="cover cover-three">
+              <img
+         src="/images/home/ricostruzione-c.jpg"
+          alt="Ricostruzione Emilia-Romagna 2012-2022 visual identity"
+         >
+            </div>
+            <div class="project-meta">
+              <strong>Ricostruzione.</strong>
+              <span>Documentary / Post-production  ↗</span>
+            </div>
+          </a>
+          <a class="project wide" href="work/comitato-ventotene.html">
+            <div class="cover cover-four">
+              COMITATO VENTOTENE
+            </div>
+            <div class="project-meta">
+              <strong>Comitato Ventotene</strong>
+              <span>Visual identity / Brand applications  ↗</span>
+            </div>
+          </a>
+          <a class="project wide" href="work/ludwig-schneider-gallery.html">
+            <div class="cover cover-five">
+              LUDWIG SCHNEIDER GALLERY
+            </div>
+            <div class="project-meta">
+              <strong>Ludwig Schneider Gallery</strong>
+              <span>Creative direction / Web design  ↗</span>
+            </div>
+          </a>
+          <a class="project wide" href="work/saddled.html">
+            <div class="cover cover-two">
+              SADDLED
+            </div>
+            <div class="project-meta">
+              <strong>Saddled</strong>
+              <span>Independent filmmaking / Editing ↗</span>
+            </div>
+          </a>
+        </div>
+        <div class="endnote">
+          END OF SELECTED WORK
+          <span>092</span>
+        </div>
+      </section>
+      <!-- About: studio profile -->
+      <section id="about" class="view" hidden>
+        <header class="section-header">
+          <h1>About</h1>
+        </header>
+        <div class="case">
+          <!-- Studio identity and introduction -->
+          <!-- The existing logo remains the fallback until about-cover.svg is added. -->
+          <object class="about-cover" data="images/about-cover.svg" type="image/svg+xml" aria-label="092 Studio">
+            <img class="about-logo" src="images/logo.svg" alt="092 Studio logo">
+          </object>
+          <h2>Independent creative practice.<br>Based in London.</h2>
+          <div class="case-copy">
+            <p>092 Studio is the independent creative practice of Ruben Giovannoni, an Italian graphic designer and filmmaker based in London.</p>
+            <p>Working across visual identity, art direction, graphic design and audiovisual production, I bring together visual communication and storytelling.</p>
+          </div>
+
+          <!-- 02 — Areas of practice -->
+          <section class="case-section" aria-labelledby="about-services">
+            <div class="case-text">
+              <div>
+                <span class="eyebrow">02</span>
+                <h2 id="about-services">Areas of practice</h2>
+              </div>
+              <div class="case-copy">
+                <p><strong>Design</strong><br>Visual identity, branding, graphic design, editorial design and art direction.</p>
+                <p><strong>Film</strong><br>Video production, directing, editing, screenwriting and audiovisual storytelling.</p>
+                <p><strong>Creative direction</strong><br>Concept development, visual research and multidisciplinary creative projects.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- 03 — My approach -->
+          <section class="case-section" aria-labelledby="about-approach">
+            <div class="case-text">
+              <div>
+                <span class="eyebrow">03</span>
+                <h2 id="about-approach">My approach</h2>
+              </div>
+              <div class="case-copy">
+                <p>What I enjoy most about creative work is the gradual transformation of an idea into something tangible.</p>
+                <p>Much like painting or working with clay, the creative process rarely begins with something beautiful. It takes shape through experimentation, refinement and a succession of small decisions.</p>
+                <p><strong>For me, the most rewarding moment is when a rough draft begins to become something genuinely compelling.</strong></p>
+                <p>I believe in trusting that process, combining technical knowledge with creative sensitivity and allowing ideas the time and space they need to develop.</p>
+              </div>
+            </div>
+            <!-- Replace the placeholder div with an img element when the portrait is ready. -->
+            <figure class="asset about-portrait">
+              <div class="asset-placeholder">
+                <span>Portrait — Ruben Giovannoni</span>
+                <small>IMAGE PLACEHOLDER</small>
+              </div>
+              <figcaption>Ruben Giovannoni — 092 Studio</figcaption>
+            </figure>
+          </section>
+
+          <!-- 04 — Working together -->
+          <section class="case-section" aria-labelledby="about-collaboration">
+            <div class="case-text">
+              <div>
+                <span class="eyebrow">04</span>
+                <h2 id="about-collaboration">Working together</h2>
+              </div>
+              <div class="case-copy">
+                <p>My professional experience spans independent businesses, established sporting organisations, cultural projects and audiovisual productions.</p>
+                <p>Regardless of the scale or nature of a project, what motivates me is the opportunity to create something that makes a meaningful difference to the people I work with.</p>
+                <p>I welcome collaborations with agencies, independent businesses, cultural institutions, filmmakers and individuals who share an appreciation for thoughtful creative work.</p>
+              </div>
+            </div>
+          </section>
+
+          <!-- Contact call to action -->
+          <div class="case-end">
+            <h2>Let's make something happen.</h2>
+            <p>Based in London. Available for freelance projects and creative collaborations.</p>
+            <a class="case-back" href="#contact">Get in touch ↗</a>
+          </div>
+        </div>
+      </section>
+      <!-- Contact: direct links, without a contact form -->
+      <section id="contact" class="view" hidden>
+        <header class="section-header">
+          <h1>Contact</h1>
+          <span>092 / London</span>
+        </header>
+        <div class="contact-content">
+          <h2>Let's make<br>something happen.</h2>
+          <p class="contact-intro">Available for freelance projects, creative collaborations and new opportunities.</p>
+
+          <!-- 01 — Email -->
+          <section class="contact-group" aria-labelledby="contact-email">
+            <h3 id="contact-email" class="eyebrow">01 / Email</h3>
+            <a class="contact-link contact-email" href="mailto:ruben@092studio.uk">
+              <span>ruben@092studio.uk</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </section>
+
+          <!-- 02 — Social profiles -->
+          <section class="contact-group" aria-labelledby="contact-social">
+            <h3 id="contact-social" class="eyebrow">02 / Elsewhere</h3>
+            <a class="contact-link" href="https://www.instagram.com/092studio.uk/" target="_blank" rel="noopener noreferrer">
+              <span>Instagram</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+            <a class="contact-link" href="https://www.linkedin.com/in/RubenGiovannoni/" target="_blank" rel="noopener noreferrer">
+              <span>LinkedIn</span>
+              <span aria-hidden="true">↗</span>
+            </a>
+          </section>
+          <p class="contact-location">Based in London, United Kingdom</p>
+        </div>
+      </section>
+      <section id="case-study" class="view" hidden>
+        <a class="back" href="#work">← Selected work</a>
+        <header class="section-header">
+          <h1>Case study</h1>
+        </header>
+        <h2 id="case-title"></h2>
+        <div class="cover case-cover">
+          PROJECT IMAGE
+        </div>
+        <p class="placeholder-note">Case study content — to be added.</p>
+      </section>
+    </main>
+    <!-- Case study overlay -->
+    <section id="project-panel" class="project-panel" aria-label="Project case study" hidden inert>
+      <header class="panel-bar">
+        <button type="button" data-close-panel>← All projects</button>
+        <div class="panel-actions">
+          <button type="button" id="copy-project" aria-label="Copy project link">Share link ↗</button>
+          <button type="button" data-close-panel aria-label="Close case study"></button>
+        </div>
+      </header>
+      <div id="panel-content" class="panel-content">
+
+      </div>
+      <p id="panel-status" class="visually-hidden" role="status"></p>
+    </section>
+  </body>
 </html>
